@@ -1,28 +1,33 @@
 body{
-    background-color: rgba(249, 249, 249);
+    background-color: rgba(249, 249, 249); 
+    font-family: 'gelasio', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+}
+
+.alineado{
+    margin: 0 auto;    
     height: 300px;
     width: 600px;
     text-align: center;
-    margin: 0 auto;
     margin-top: 36px;
     font-family: 'gelasio', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;  
-      
+         
 }
 
 h1{
     font-size: 49px;
-    margin-bottom: 90px;
+    margin-bottom: 90px;    
 }
 
 .subtitulo{
     line-height: 27px; 
     color: rgba(131, 140, 149);   
-    font-size: 18px;    
+    font-size: 18px;
 }
 
 .iconos{
-    text-align: center;
+    background-color: rgba(249, 249, 249);
     font-size: 20px;
+    
 }
 
 .iconos a{
@@ -32,10 +37,17 @@ h1{
 main{
     font-size: 21px;
     line-height: 46px;
-    margin-top: 60px;
+    margin-top: 90px;
     text-decoration: none;
     color: black;
-    padding-bottom: 35px;
+    background-color: rgba(249, 249, 249);
+    text-align: center;  
+    
+}
+
+hr{
+    width: 650px;
+    margin-top: 50px;
 }
 
 main a{
@@ -45,10 +57,47 @@ main a{
 
 footer{
     color: rgba(131, 140, 149);  
-    font-size: 16px;
+    font-size: 18px;
+    text-align: center;
+    padding-bottom: 3px;
 }
 
 footer a{
     color: black;
 }
+
+.volver a{
+    color: black;
+    font-size: 16px;
+}
+
+h2{
+    font-size: 37px;
+    text-decoration: underline;
+    text-underline-offset: 12px;
+    margin-bottom: -15px;
+}
+
+.texto{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.subtitulo2{
+    line-height: 27px; 
+    color: rgba(131, 140, 149);   
+    font-size: 18px;
+    margin-bottom: -35px;
+}
+
+.dia{
+    font-size: 15px;
+    color:rgb(175, 183, 190);
+    margin-bottom: -30px;
+    margin-top: 50px;
+}
+
+.espacio{
+}
+
 
